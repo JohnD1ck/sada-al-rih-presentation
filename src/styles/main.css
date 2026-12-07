@@ -394,8 +394,7 @@ button {
   margin-bottom: clamp(3rem, 7vw, 6rem);
 }
 
-.section-heading h2,
-.sources h2 {
+.section-heading h2 {
   margin: 0.7rem 0 0;
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(2.6rem, 5vw, 5.2rem);
@@ -656,6 +655,10 @@ button {
   transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
 }
 
+.source-card--chapter {
+  min-height: 165px;
+}
+
 .source-card:hover {
   transform: translateY(-3px);
   border-color: rgba(203, 189, 153, 0.48);
@@ -769,42 +772,6 @@ button {
   font-size: 0.82rem;
 }
 
-.sources {
-  min-height: 520px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 5vw;
-  padding: clamp(5rem, 9vw, 8rem) clamp(1.25rem, 7vw, 7rem);
-  background: #c9c2ad;
-}
-
-.sources-panel {
-  border-right: 1px solid rgba(23, 25, 20, 0.22);
-  padding-right: clamp(2rem, 5vw, 5rem);
-}
-
-.sources-panel p {
-  max-width: 560px;
-  color: #4f5147;
-}
-
-.source-actions {
-  display: flex;
-  gap: 2.5rem;
-  margin-top: 2rem;
-}
-
-.source-actions a {
-  border-bottom: 1px solid var(--red);
-  color: var(--red-dark);
-  font-weight: 700;
-}
-
-.source-actions span {
-  margin-right: 0.5rem;
-}
-
 .site-footer {
   min-height: 100px;
   display: flex;
@@ -817,7 +784,14 @@ button {
 }
 
 .site-footer p {
+  max-width: 82ch;
   margin: 0;
+  line-height: 1.8;
+}
+
+.site-footer p a {
+  border-block-end: 1px solid rgba(203, 189, 153, 0.65);
+  color: #f1eddf;
 }
 
 .story-experience {
@@ -1414,16 +1388,6 @@ button {
 
   .source-card {
     min-height: 250px;
-  }
-
-  .sources {
-    grid-template-columns: 1fr;
-  }
-
-  .sources-panel {
-    border-right: 0;
-    border-top: 1px solid var(--line);
-    padding: 2rem 0 0;
   }
 
   .site-footer {
