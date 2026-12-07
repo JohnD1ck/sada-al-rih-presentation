@@ -41,51 +41,116 @@
     },
   ];
 
-  const stories = [
+  const sources = [
     {
-      title: "رِفاق",
-      enTitle: "Brotherhood",
-      author: "أرييل لورانس",
-      status: "موضع غير مؤكد",
-      text: "يعثر ياسيو على صبيٍ في طريقه ويحاول إنقاذ طائرة ورقية عالقة؛ يوقظ المشهد ذكرى أخيه ويستدعي سؤال معنى الأخوّة.",
-      link: "https://universe.leagueoflegends.com/en_US/story/yasuo-color-story/",
-      mark: "兄",
+      category: "yasuo",
+      title: "Yasuo — Biography",
+      type: "سيرة شخصية",
+      language: "English",
+      publisher: "Riot Games · Universe of League of Legends",
+      kind: "text",
+      url: "https://universe.leagueoflegends.com/en_US/story/champion/yasuo/",
     },
     {
-      title: "اعترافات النصل المكسور",
-      enTitle: "The Broken Blade",
-      author: "أرييل لورانس",
-      status: "تسلسل مؤكد",
-      text: "ثلاث حكايات تتبع ريفن أمام مجلس القرية وياسيو في ظلال الأدلة؛ تبدأ بها الحقيقة، ولا تنتهي بالحكم على الشخص وحده.",
-      link: "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-1-story/",
-      mark: "断",
+      category: "yasuo",
+      title: "Brotherhood",
+      type: "قصة قصيرة",
+      language: "English",
+      publisher: "Riot Games · Universe of League of Legends",
+      kind: "text",
+      url: "https://universe.leagueoflegends.com/en_US/story/yasuo-color-story/",
     },
     {
-      title: "طريق إلى الخراب",
-      enTitle: "The Road to Ruin",
-      author: "المؤلف غير معروض",
-      status: "موضع تأملي",
-      text: "بصوت ياسيو نفسه يتأمل الرجل الهارب في مطاردة التيه، وذكرى الأخ الذي واجهه، وسؤال إن كان يمكن الاستمرار.",
-      link: "https://universe.leagueoflegends.com/en_US/story/the-road-to-ruin-story/",
-      mark: "路",
+      category: "yasuo",
+      title: "The Road to Ruin",
+      type: "قصة قصيرة",
+      language: "English",
+      publisher: "Riot Games · Universe of League of Legends",
+      kind: "text",
+      url: "https://universe.leagueoflegends.com/en_US/story/the-road-to-ruin-story/",
     },
     {
-      title: "العصفورة والغصن",
-      enTitle: "The Bird and the Branch",
-      author: "أرييل لورانس",
-      status: "خلال الترحال",
-      text: "تلتقي تاليا بياسيو في جبال آيونيا، فتتعلم منه الانضباط ومهارة الصمود، قبل أن يفرقا كلٌ في دربه.",
-      link: "https://universe.leagueoflegends.com/en_US/story/bird-and-branch-story/",
-      mark: "鳥",
+      category: "yasuo",
+      title: "The Bird and the Branch",
+      type: "قصة قصيرة",
+      language: "English",
+      publisher: "Riot Games · Universe of League of Legends",
+      kind: "text",
+      url: "https://universe.leagueoflegends.com/en_US/story/bird-and-branch-story/",
     },
     {
-      title: "نصلٌ بلا غمد",
-      enTitle: "A Sword Without a Sheath",
-      author: "جو لانفورد",
-      status: "مرجح قبل المواجهة",
-      text: "يروي يونه بصوتيّ كيف رأى موهبة أخيه واندفاعه، وكيف حوّل موت الشيخ سوما حزنًا إلى قرار بالقبض عليه.",
-      link: "https://universe.leagueoflegends.com/en_US/story/a-sword-without-a-sheath-story/",
-      mark: "剣",
+      category: "yone",
+      title: "Yone — Biography",
+      type: "سيرة شخصية",
+      language: "English",
+      publisher: "Riot Games · Universe of League of Legends",
+      kind: "text",
+      url: "https://universe.leagueoflegends.com/en_US/story/champion/yone/",
+    },
+    {
+      category: "yone",
+      title: "Severed",
+      type: "قصة قصيرة",
+      language: "English",
+      publisher: "Riot Games · Universe of League of Legends",
+      kind: "text",
+      url: "https://universe.leagueoflegends.com/en_US/story/yone-color-story/",
+    },
+    {
+      category: "shared",
+      title: "A Sword Without a Sheath",
+      type: "قصة قصيرة",
+      language: "English",
+      publisher: "Riot Games · Universe of League of Legends",
+      kind: "text",
+      url: "https://universe.leagueoflegends.com/en_US/story/a-sword-without-a-sheath-story/",
+    },
+    {
+      category: "shared",
+      title: "Confessions of a Broken Blade: Part I",
+      type: "قصة قصيرة · الجزء الأول",
+      language: "English",
+      publisher: "Riot Games · Universe of League of Legends",
+      kind: "text",
+      url: "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-1-story/",
+    },
+    {
+      category: "shared",
+      title: "Confessions of a Broken Blade: Part 2",
+      type: "قصة قصيرة · الجزء الثاني",
+      language: "English",
+      publisher: "Riot Games · Universe of League of Legends",
+      kind: "text",
+      url: "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-2-story/",
+    },
+    {
+      category: "shared",
+      title: "Confessions of a Broken Blade: Part 3",
+      type: "قصة قصيرة · الجزء الثالث",
+      language: "English",
+      publisher: "Riot Games · Universe of League of Legends",
+      kind: "text",
+      url: "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-3-story/",
+    },
+    {
+      category: "audiovisual",
+      title: "The Path, An Ionian Myth | Spirit Blossom 2020 Animated Trailer",
+      type: "مقطع رسوم متحركة · Spirit Blossom 2020",
+      language: "English",
+      publisher: "League of Legends · YouTube",
+      kind: "video",
+      subtitleNote: "أظهر مشغل YouTube أن التسميات التوضيحية غير متاحة عند التحقق.",
+      url: "https://www.youtube.com/watch?v=u9fFG4ZLp9Y",
+    },
+    {
+      category: "audiovisual",
+      title: "Kin of the Stained Blade | Spirit Blossom 2020 Cinematic",
+      type: "مقطع سينمائي · Spirit Blossom 2020",
+      language: "English",
+      publisher: "League of Legends · YouTube",
+      kind: "video",
+      subtitleNote: "تعذّر التحقق من توفر تسميات عربية لهذا الفيديو في المتصفح.",
+      url: "https://www.youtube.com/watch?v=D4L0OkSrsI8",
     },
   ];
 
@@ -122,40 +187,86 @@
     window.open(stageSource.dataset.link, "_blank", "noopener,noreferrer");
   });
 
-  const storyGrid = document.querySelector("#storyGrid");
-  stories.forEach((story) => {
-    const card = document.createElement("article");
-    card.className = "story-card reveal";
-    card.innerHTML = `
-      <div class="story-mark" aria-hidden="true">${story.mark}</div>
-      <p class="story-status">${story.status}</p>
-      <h3>${story.title}</h3>
-      <p class="story-en" lang="en" dir="ltr">${story.enTitle}</p>
-      <button type="button" aria-label="اقرأ ملخص ${story.title}">
-        استكشف الحكاية <span aria-hidden="true">←</span>
-      </button>
-    `;
-    card.querySelector("button").addEventListener("click", () => openStory(story));
-    storyGrid.appendChild(card);
-  });
+  function addExternalLink(container, href, label, accessibleLabel) {
+    const link = document.createElement("a");
+    link.href = href;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.setAttribute("aria-label", accessibleLabel);
+    link.appendChild(document.createTextNode(label));
 
-  const dialog = document.querySelector("#storyDialog");
-  const dialogKicker = document.querySelector("#dialogKicker");
-  const dialogTitle = document.querySelector("#dialogTitle");
-  const dialogText = document.querySelector("#dialogText");
-  const dialogLink = document.querySelector("#dialogLink");
-
-  function openStory(story) {
-    dialogKicker.textContent = `${story.status} — بقلم ${story.author}`;
-    dialogTitle.textContent = story.title;
-    dialogText.textContent = story.text;
-    dialogLink.href = story.link;
-    dialog.showModal();
+    const icon = document.createElement("span");
+    icon.setAttribute("aria-hidden", "true");
+    icon.textContent = "↗";
+    link.appendChild(icon);
+    container.appendChild(link);
   }
 
-  document.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
-  dialog.addEventListener("click", (event) => {
-    if (event.target === dialog) dialog.close();
+  function appendMetadata(metadata, label, value, language) {
+    const row = document.createElement("div");
+    const term = document.createElement("dt");
+    term.textContent = label;
+    const description = document.createElement("dd");
+    description.textContent = value;
+    if (language) {
+      description.lang = language;
+      description.dir = "ltr";
+    }
+
+    row.append(term, description);
+    metadata.appendChild(row);
+  }
+
+  const sourceCards = new Map(
+    [...document.querySelectorAll(".source-card-grid")].map((grid) => [grid.dataset.sourceCategory, grid]),
+  );
+  sources.forEach((source) => {
+    const grid = sourceCards.get(source.category);
+    if (!grid) {
+      throw new Error(`Missing source category container: ${source.category}`);
+    }
+
+    const card = document.createElement("article");
+    card.className = "source-card";
+
+    const type = document.createElement("p");
+    type.className = "source-type";
+    type.textContent = source.type;
+
+    const title = document.createElement("h4");
+    title.className = "source-title";
+    title.lang = "en";
+    title.dir = "ltr";
+    title.textContent = source.title;
+
+    const metadata = document.createElement("dl");
+    metadata.className = "source-metadata";
+    appendMetadata(metadata, "الجهة", source.publisher, "en");
+    appendMetadata(metadata, "لغة المصدر", source.language, "en");
+
+    const status = document.createElement("p");
+    status.className = "source-translation-status";
+    status.textContent = source.kind === "text"
+      ? "الترجمة العربية الآلية غير رسمية."
+      : source.subtitleNote;
+
+    const actions = document.createElement("div");
+    actions.className = "source-card-actions";
+    if (source.kind === "text") {
+      addExternalLink(actions, source.url, "اقرأ الأصل", `اقرأ المصدر الرسمي: ${source.title} (يفتح في تبويب جديد)`);
+      const translationUrl = `https://translate.google.com/translate?sl=en&tl=ar&u=${encodeURIComponent(source.url)}`;
+      addExternalLink(
+        actions,
+        translationUrl,
+        "ترجمة آلية",
+        `افتح ترجمة آلية غير رسمية إلى العربية للمصدر: ${source.title} (يفتح في تبويب جديد)`,
+      );
+    } else {
+      addExternalLink(actions, source.url, "شاهد على YouTube", `شاهد العمل الرسمي: ${source.title} (يفتح في تبويب جديد)`);
+    }
+
+    card.append(type, title, metadata, status, actions);
+    grid.appendChild(card);
   });
 
   const menuToggle = document.querySelector(".menu-toggle");

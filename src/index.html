@@ -22,9 +22,6 @@
       <div class="nav-links" id="navLinks">
         <a class="active" href="#home" aria-current="location">الرئيسية</a>
         <a href="#stories">الحكايات</a>
-        <span class="nav-unavailable" aria-disabled="true">
-          الشخصيات<span class="sr-only"> — غير متاح بعد</span>
-        </span>
         <a href="#journey">الذكريات</a>
         <a href="#sources">المصادر</a>
       </div>
@@ -111,9 +108,51 @@
           <h2 id="stories-title">آثار الريح في السرد الرسمي</h2>
         </header>
 
-        <div class="story-grid" id="storyGrid"></div>
+        <div class="source-library" id="sourceLibrary">
+          <section class="source-category reveal" aria-labelledby="yasuoSourcesTitle">
+            <header class="source-category-heading">
+              <div>
+                <h3 id="yasuoSourcesTitle">ياسو</h3>
+                <p>السيرة الرسمية والقصص التي تتقاطع مع رحلته.</p>
+              </div>
+            </header>
+            <div class="source-card-grid" data-source-category="yasuo"></div>
+          </section>
+
+          <section class="source-category reveal" aria-labelledby="yoneSourcesTitle">
+            <header class="source-category-heading">
+              <div>
+                <h3 id="yoneSourcesTitle">يوني</h3>
+                <p>السيرة الرسمية والحكاية التي تروي عودته من عالم الأرواح.</p>
+              </div>
+            </header>
+            <div class="source-card-grid" data-source-category="yone"></div>
+          </section>
+
+          <section class="source-category reveal" aria-labelledby="sharedSourcesTitle">
+            <header class="source-category-heading">
+              <div>
+                <h3 id="sharedSourcesTitle">تاريخ مشترك</h3>
+                <p>مصادر تتناول الأخوين، سوما، والأحداث التي أعادت تشكيل الحقيقة.</p>
+              </div>
+            </header>
+            <div class="source-card-grid" data-source-category="shared"></div>
+          </section>
+
+          <section class="source-category reveal" aria-labelledby="audiovisualSourcesTitle">
+            <header class="source-category-heading">
+              <div>
+                <h3 id="audiovisualSourcesTitle">أعمال سمعية وبصرية</h3>
+                <p>مقطعا Spirit Blossom الرسميان؛ مواد لفعالية منفصلة لا نعرضها بوصفها تسجيلاً لأحداث السرد الأساسي.</p>
+              </div>
+            </header>
+            <div class="source-card-grid" data-source-category="audiovisual"></div>
+          </section>
+        </div>
         <p class="source-note reveal">
-          الملخصات التالية من عملنا الخاص؛ ولا تحتوي على نصوص مترجمة أو مقتطفات محمية.
+          صفحات Riot الرسمية المتاحة التي فُحصت باللغة الإنجليزية؛ لم يظهر إصدار عربي رسمي بينها.
+          روابط الترجمة تستخدم خدمة آلية خارجية، وهي غير رسمية وقد تخطئ. لا ننسخ نصوص هذه الأعمال هنا.
+          لم يعرض مشغل YouTube تسميات توضيحية لمقطع The Path عند الفحص؛ وتعذّر التحقق من تسميات Kin.
         </p>
       </section>
 
@@ -131,10 +170,10 @@
             ملك للشركة. هذا الإقرار للتعريف فقط ولا يمنح إذناً أو ترخيصاً باستخدام أي ملكية فكرية.
           </p>
           <div class="source-actions">
-            <a href="https://universe.leagueoflegends.com/en_US/story/champion/yasuo/" target="_blank" rel="noreferrer">
+            <a href="https://universe.leagueoflegends.com/en_US/story/champion/yasuo/" target="_blank" rel="noopener noreferrer">
               السيرة الرسمية <span aria-hidden="true">↗</span>
             </a>
-            <a href="https://www.riotgames.com/en/legal" target="_blank" rel="noreferrer">
+            <a href="https://www.riotgames.com/en/legal" target="_blank" rel="noopener noreferrer">
               سياسة الحقوق الرسمية <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -234,16 +273,6 @@
           <button class="reader-text-button" id="exploreOtherPath" type="button">اكتشف الطريق الآخر</button>
         </div>
       </section>
-    </dialog>
-
-    <dialog class="story-dialog" id="storyDialog">
-      <div class="dialog-inner">
-        <button class="dialog-close" type="button" aria-label="إغلاق">×</button>
-        <p class="dialog-kicker" id="dialogKicker"></p>
-        <h2 id="dialogTitle"></h2>
-        <p id="dialogText"></p>
-        <a id="dialogLink" href="#" target="_blank" rel="noreferrer">افتح المصدر الرسمي ↗</a>
-      </div>
     </dialog>
 
     <script src="./scripts/main.js"></script>
