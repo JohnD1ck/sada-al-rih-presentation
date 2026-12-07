@@ -26,7 +26,7 @@ $stagingCreated = $false
 $manifestTemporaryCreated = $false
 
 function Get-ArtifactInventory([string]$Directory) {
-  $rootItem = Get-Item -LiteralPath $Directory -ErrorAction Stop
+  $rootItem = Get-Item -LiteralPath $Directory -Force -ErrorAction Stop
   if (-not $rootItem.PSIsContainer -or ($rootItem.Attributes -band [System.IO.FileAttributes]::ReparsePoint)) {
     throw "Artifact path is not a regular directory: $Directory"
   }
@@ -79,7 +79,7 @@ function Assert-ArtifactHashes($Actual, $Expected, [string]$Description) {
 }
 
 function Read-ArtifactManifest([string]$Path) {
-  $item = Get-Item -LiteralPath $Path -ErrorAction Stop
+  $item = Get-Item -LiteralPath $Path -Force -ErrorAction Stop
   if ($item.PSIsContainer -or ($item.Attributes -band [System.IO.FileAttributes]::ReparsePoint)) {
     throw "Artifact manifest is not a regular file: $Path"
   }
