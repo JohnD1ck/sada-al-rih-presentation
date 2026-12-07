@@ -8,35 +8,35 @@
       status: "الماضي المؤكد",
       title: "التلميذ المتّقد",
       kanji: "風",
-      text: "نشأ ياسيو ويونه في آيونيا، وكان ياسيو موهوبًا وجريئًا، بينما اتسم يونه بالحزم والانضباط. تحت إشراف الشيخ سوما تعلّما فنون السيف والرياح، لكن اندفاع ياسيو أحيانًا سبقه في الطريق.",
+      text: "نشأ ياسو ويوني في آيونيا؛ كان ياسو موهوبًا وجريئًا، بينما اتسم يوني بالحزم والانضباط. وتعلّما فنون السيف والرياح تحت إشراف الشيخ سوما، لكن اندفاع ياسو كان يسبقه أحيانًا.",
       link: "https://universe.leagueoflegends.com/en_US/story/champion/yasuo/",
     },
     {
       status: "نقطة الانعطاف",
       title: "الغيبة الفادحة",
       kanji: "罪",
-      text: "خلال غزو نوكسوس، ترك ياسيو واجبه لحماية الشيخ سوما وانضم إلى المعركة. عند عودته كان سوما ميتًا؛ فبدل أن ينتظر حكمًا، حمل ياسيو الاتهام بالقتل وبدأ درب المنفى.",
+      text: "خلال غزو نوكسوس، ترك ياسو واجبه لحماية الشيخ سوما وانضم إلى المعركة. عند عودته كان سوما ميتًا؛ فبدل أن ينتظر حكمًا، حمل ياسو الاتهام بالقتل وبدأ درب المنفى.",
       link: "https://universe.leagueoflegends.com/en_US/story/champion/yasuo/",
     },
     {
       status: "الدافع المؤسف",
       title: "مواجهة الأخ",
       kanji: "兄",
-      text: "تتبعه أخوه يونه الذي يراه مسؤولًا عما حدث. تنتهي المطاردة بمواجهة حاسمة يقتل فيها ياسيو يونه؛ فالملحمة لا تنهي الصراع، بل تحوّل الندم إلى عبء يدفعه إلى الاستمرار.",
+      text: "تتبعه أخوه يوني الذي يراه مسؤولًا عما حدث. تنتهي المطاردة بمواجهة حاسمة يقتل فيها ياسو يوني؛ فالملحمة لا تنهي الصراع، بل تحوّل الندم إلى عبء يدفعه إلى الاستمرار.",
       link: "https://universe.leagueoflegends.com/en_US/story/a-sword-without-a-sheath-story/",
     },
     {
       status: "التنقل والتعلم",
       title: "التائه والمتأمل",
       kanji: "旅",
-      text: "في غربته يلتقي ياسيو بأشخاص يتعلّم منهم ويتعلّمون منه، ومنهم تاليا. يشاركها في فهم أثر الريح والحجر، ثم تواصل هي طريقها ويواصل هو البحث عن ذاته والحقيقة.",
+      text: "في غربته يلتقي ياسو بأشخاص يتعلّم منهم ويتعلّمون منه، ومنهم تاليا. يشاركها في فهم أثر الريح والحجر، ثم تواصل هي طريقها ويواصل هو البحث عن ذاته والحقيقة.",
       link: "https://universe.leagueoflegends.com/en_US/story/bird-and-branch-story/",
     },
     {
       status: "حقيقةٌ غير كاملة",
       title: "الطريق إلى الحقيقة",
       kanji: "道",
-      text: "عند عودته إلى القرية تلتقي به أدلة تعيد رسم ما حدث للشيخ سوما، وتكشف دور المنفية نوكسوسية ريفن في المأساة. لا تمحو الحقيقة الندم، لكنها تمنح ياسيو سببًا للنهوض.",
+      text: "عند عودته إلى القرية تلتقي به أدلة تعيد رسم ما حدث للشيخ سوما، وتكشف دور المنفية نوكسوسية ريفن في المأساة. لا تمحو الحقيقة الندم، لكنها تمنح ياسو سببًا للنهوض.",
       link: "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-3-story/",
     },
   ];
@@ -44,113 +44,198 @@
   const sources = [
     {
       category: "yasuo",
-      title: "Yasuo — Biography",
+      arabicTitle: "ياسو — السيرة الرسمية",
+      originalTitle: "Yasuo — Biography",
+      description: "سيرة رسمية تلخص نشأة ياسو وتدريبه لدى سوما وما أعقب مقتل المعلم من اتهام وبحث عن الحقيقة.",
       type: "سيرة شخصية",
-      language: "English",
+      language: "الإنجليزية",
       publisher: "Riot Games · Universe of League of Legends",
-      kind: "text",
+      completeness: "سيرة تعريفية موجزة؛ لا تغني عن القصص القصيرة التي تتناول أحداثاً محددة.",
+      translationStatus: "لم نتحقق من ترجمة عربية رسمية أو كاملة مرخّصة لهذه الصفحة.",
+      actionLabel: "اقرأ السيرة الرسمية بالإنجليزية",
       url: "https://universe.leagueoflegends.com/en_US/story/champion/yasuo/",
     },
     {
       category: "yasuo",
-      title: "Brotherhood",
+      arabicTitle: "رابطة الأخوين",
+      originalTitle: "Brotherhood",
+      description: "قصة قصيرة من أرشيف Universe تتناول رابطة الأخوين ضمن عالم ياسو.",
       type: "قصة قصيرة",
-      language: "English",
+      language: "الإنجليزية",
       publisher: "Riot Games · Universe of League of Legends",
-      kind: "text",
+      completeness: "النص الكامل للقصة القصيرة على الصفحة الأصلية؛ لا يغطي كامل مسار ياسو.",
+      translationStatus: "لم نتحقق من ترجمة عربية رسمية أو كاملة مرخّصة لهذه الصفحة.",
+      actionLabel: "اقرأ القصة القصيرة بالإنجليزية",
       url: "https://universe.leagueoflegends.com/en_US/story/yasuo-color-story/",
     },
     {
       category: "yasuo",
-      title: "The Road to Ruin",
+      arabicTitle: "طريق إلى الخراب",
+      originalTitle: "The Road to Ruin",
+      description: "قصة قصيرة تستعيد سؤالاً عن الريح والأخوين وتعرض جانباً من رحلة ياسو.",
       type: "قصة قصيرة",
-      language: "English",
+      language: "الإنجليزية",
       publisher: "Riot Games · Universe of League of Legends",
-      kind: "text",
+      completeness: "النص الكامل للقصة القصيرة على الصفحة الأصلية؛ لا يغطي كل أحداث الشخصية.",
+      translationStatus: "لم نتحقق من ترجمة عربية رسمية أو كاملة مرخّصة لهذه الصفحة.",
+      actionLabel: "اقرأ القصة القصيرة بالإنجليزية",
       url: "https://universe.leagueoflegends.com/en_US/story/the-road-to-ruin-story/",
     },
     {
       category: "yasuo",
-      title: "The Bird and the Branch",
+      arabicTitle: "العصفورة والغصن",
+      originalTitle: "The Bird and the Branch",
+      description: "قصة قصيرة تجمع ياسو وتاليا حول القوة والريح والأرض.",
       type: "قصة قصيرة",
-      language: "English",
+      language: "الإنجليزية",
       publisher: "Riot Games · Universe of League of Legends",
-      kind: "text",
+      completeness: "النص الكامل للقصة القصيرة على الصفحة الأصلية؛ لا يروي كامل رحلة أي من الشخصيتين.",
+      translationStatus: "لم نتحقق من ترجمة عربية رسمية أو كاملة مرخّصة لهذه الصفحة.",
+      actionLabel: "اقرأ القصة القصيرة بالإنجليزية",
       url: "https://universe.leagueoflegends.com/en_US/story/bird-and-branch-story/",
     },
     {
       category: "yone",
-      title: "Yone — Biography",
+      arabicTitle: "يوني — السيرة الرسمية",
+      originalTitle: "Yone — Biography",
+      description: "سيرة رسمية عن نشأة يوني وعلاقته بياسو وعودته من عالم الأرواح.",
       type: "سيرة شخصية",
-      language: "English",
+      language: "الإنجليزية",
       publisher: "Riot Games · Universe of League of Legends",
-      kind: "text",
+      completeness: "سيرة تعريفية موجزة؛ لا تحل محل القصص المنشورة عن يوني.",
+      translationStatus: "لم نتحقق من ترجمة عربية رسمية أو كاملة مرخّصة لهذه الصفحة.",
+      actionLabel: "اقرأ السيرة الرسمية بالإنجليزية",
       url: "https://universe.leagueoflegends.com/en_US/story/champion/yone/",
     },
     {
       category: "yone",
-      title: "Severed",
+      arabicTitle: "مبتور",
+      originalTitle: "Severed",
+      description: "قصة قصيرة رسمية مرتبطة بيوني؛ تتيح صفحة المصدر النص الأصلي.",
       type: "قصة قصيرة",
-      language: "English",
+      language: "الإنجليزية",
       publisher: "Riot Games · Universe of League of Legends",
-      kind: "text",
+      completeness: "النص الكامل للقصة القصيرة على الصفحة الأصلية؛ لا يغطي كامل تاريخ يوني.",
+      translationStatus: "لم نتحقق من ترجمة عربية رسمية أو كاملة مرخّصة لهذه الصفحة.",
+      actionLabel: "اقرأ القصة القصيرة بالإنجليزية",
       url: "https://universe.leagueoflegends.com/en_US/story/yone-color-story/",
     },
     {
       category: "shared",
-      title: "A Sword Without a Sheath",
+      arabicTitle: "سيف بلا غمد",
+      originalTitle: "A Sword Without a Sheath",
+      description: "قصة قصيرة تتناول ياسو ويوني في سياق علاقتهما ومواجهتهما.",
       type: "قصة قصيرة",
-      language: "English",
+      language: "الإنجليزية",
       publisher: "Riot Games · Universe of League of Legends",
-      kind: "text",
+      completeness: "النص الكامل للقصة القصيرة على الصفحة الأصلية؛ لا يروي كامل تاريخ الأخوين.",
+      translationStatus: "لم نتحقق من ترجمة عربية رسمية أو كاملة مرخّصة لهذه الصفحة.",
+      actionLabel: "اقرأ القصة القصيرة بالإنجليزية",
       url: "https://universe.leagueoflegends.com/en_US/story/a-sword-without-a-sheath-story/",
     },
     {
       category: "shared",
-      title: "Confessions of a Broken Blade: Part I",
+      arabicTitle: "اعترافات النصل المكسور — الجزء الأول",
+      originalTitle: "Confessions of a Broken Blade: Part I",
+      description: "تبدأ القصة المتسلسلة باتهام ريفن بجريمة في أعقاب حرب نوكسوس وآيونيا.",
       type: "قصة قصيرة · الجزء الأول",
-      language: "English",
+      language: "الإنجليزية",
       publisher: "Riot Games · Universe of League of Legends",
-      kind: "text",
+      completeness: "هذا الجزء الأول من ثلاثة؛ افتح الأجزاء الثلاثة لإكمال العمل المتسلسل.",
+      translationStatus: "لم نتحقق من ترجمة عربية رسمية أو كاملة مرخّصة للأجزاء.",
+      actionLabel: "اقرأ الجزء الأول بالإنجليزية",
       url: "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-1-story/",
     },
     {
       category: "shared",
-      title: "Confessions of a Broken Blade: Part 2",
+      arabicTitle: "اعترافات النصل المكسور — الجزء الثاني",
+      originalTitle: "Confessions of a Broken Blade: Part 2",
+      description: "تتواصل المحاكمة وتظهر أدلة جديدة في قضية مقتل الشيخ سوما.",
       type: "قصة قصيرة · الجزء الثاني",
-      language: "English",
+      language: "الإنجليزية",
       publisher: "Riot Games · Universe of League of Legends",
-      kind: "text",
+      completeness: "هذا الجزء الثاني من ثلاثة؛ افتح الأجزاء الثلاثة لإكمال العمل المتسلسل.",
+      translationStatus: "لم نتحقق من ترجمة عربية رسمية أو كاملة مرخّصة للأجزاء.",
+      actionLabel: "اقرأ الجزء الثاني بالإنجليزية",
       url: "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-2-story/",
     },
     {
       category: "shared",
-      title: "Confessions of a Broken Blade: Part 3",
+      arabicTitle: "اعترافات النصل المكسور — الجزء الثالث",
+      originalTitle: "Confessions of a Broken Blade: Part 3",
+      description: "يختتم الجزء الثالث المحاكمة ويواجه الشخصيات تبعات الماضي.",
       type: "قصة قصيرة · الجزء الثالث",
-      language: "English",
+      language: "الإنجليزية",
       publisher: "Riot Games · Universe of League of Legends",
-      kind: "text",
+      completeness: "هذا الجزء الأخير من ثلاثة؛ يكتمل العمل بقراءة الأجزاء السابقة معه.",
+      translationStatus: "لم نتحقق من ترجمة عربية رسمية أو كاملة مرخّصة للأجزاء.",
+      actionLabel: "اقرأ الجزء الثالث بالإنجليزية",
       url: "https://universe.leagueoflegends.com/en_US/story/confessions-of-a-broken-blade-act-3-story/",
     },
     {
       category: "audiovisual",
-      title: "The Path, An Ionian Myth | Spirit Blossom 2020 Animated Trailer",
+      arabicTitle: "الطريق — أسطورة آيونية",
+      originalTitle: "The Path, An Ionian Myth | Spirit Blossom 2020 Animated Trailer",
+      description: "مقطع رسوم متحركة رسمي مرتبط بفعالية Spirit Blossom لعام 2020.",
       type: "مقطع رسوم متحركة · Spirit Blossom 2020",
-      language: "English",
+      language: "الإنجليزية في بيانات النشر؛ لغة الحوار والتسميات غير مؤكدة",
       publisher: "League of Legends · YouTube",
-      kind: "video",
-      subtitleNote: "أظهر مشغل YouTube أن التسميات التوضيحية غير متاحة عند التحقق.",
+      completeness: "عمل مرئي لفعالية منفصلة؛ ليس نصاً قصصياً كاملاً أو مرجعاً لحسم الكانون الأساسي.",
+      translationStatus: "أظهر YouTube أن التسميات التوضيحية غير متاحة عند الفحص؛ لم نتحقق من ترجمة عربية.",
+      actionLabel: "شاهد المقطع الرسمي على YouTube",
       url: "https://www.youtube.com/watch?v=u9fFG4ZLp9Y",
     },
     {
       category: "audiovisual",
-      title: "Kin of the Stained Blade | Spirit Blossom 2020 Cinematic",
+      arabicTitle: "قرابة النصل الملطخ",
+      originalTitle: "Kin of the Stained Blade | Spirit Blossom 2020 Cinematic",
+      description: "سينمائية رسمية لفعالية Spirit Blossom مرتبطة بشخصيتي ياسو ويوني.",
       type: "مقطع سينمائي · Spirit Blossom 2020",
-      language: "English",
+      language: "الإنجليزية في بيانات النشر؛ لغة الحوار والتسميات غير مؤكدة",
       publisher: "League of Legends · YouTube",
-      kind: "video",
-      subtitleNote: "تعذّر التحقق من توفر تسميات عربية لهذا الفيديو في المتصفح.",
+      completeness: "عمل مرئي لفعالية منفصلة؛ لا يحل محل النصوص القصصية ولا يسرد كل الوقائع.",
+      translationStatus: "تعذّر التحقق من توفر تسميات عربية لهذا الفيديو.",
+      actionLabel: "شاهد المقطع الرسمي على YouTube",
       url: "https://www.youtube.com/watch?v=D4L0OkSrsI8",
+    },
+    {
+      category: "official",
+      arabicTitle: "أرشيف Universe الرسمي",
+      originalTitle: "Universe of League of Legends",
+      description: "أرشيف Riot للقصص والسير والشخصيات وعالم Runeterra.",
+      type: "بوابة قصص ومراجع",
+      language: "الإنجليزية في الرابط المختار",
+      publisher: "Riot Games",
+      completeness: "فهرس لأعمال متعددة؛ ليس نص قصة بعينها.",
+      translationStatus: "تختلف اللغات حسب الصفحة؛ لا تستنتج توفر العربية من وجود الأرشيف.",
+      actionLabel: "استكشف أرشيف Universe الرسمي",
+      url: "https://universe.leagueoflegends.com/en_US/",
+    },
+    {
+      category: "official",
+      arabicTitle: "قناة League of Legends الرسمية",
+      originalTitle: "League of Legends",
+      description: "القناة الرسمية التي نُشرت عليها المقطعتان المرئيتان أعلاه.",
+      type: "قناة فيديو",
+      language: "تختلف حسب الفيديو",
+      publisher: "League of Legends · YouTube",
+      completeness: "قناة تضم أعمالاً متعددة؛ تحقق من الترجمة والتسميات في كل فيديو على حدة.",
+      translationStatus: "لم نتحقق من ترجمة عربية موثوقة عامة للقناة.",
+      actionLabel: "افتح قناة League of Legends الرسمية",
+      url: "https://www.youtube.com/@leagueoflegends",
+    },
+    {
+      category: "official",
+      arabicTitle: "سياسة مشروعات المعجبين",
+      originalTitle: "Legal Jibber Jabber",
+      description: "سياسة Riot Games الرسمية المتعلقة باستخدام الملكية الفكرية في مشروعات المعجبين.",
+      type: "سياسة رسمية",
+      language: "الإنجليزية",
+      publisher: "Riot Games",
+      completeness: "السياسة الكاملة على موقع Riot؛ راجع شروطها الأصلية.",
+      translationStatus: "لم نتحقق من نسخة عربية رسمية.",
+      actionLabel: "اقرأ سياسة Riot الرسمية",
+      url: "https://www.riotgames.com/en/legal",
     },
   ];
 
@@ -202,7 +287,7 @@
     container.appendChild(link);
   }
 
-  function appendMetadata(metadata, label, value, language) {
+  function appendMetadata(metadata, label, value, language, direction) {
     const row = document.createElement("div");
     const term = document.createElement("dt");
     term.textContent = label;
@@ -210,7 +295,9 @@
     description.textContent = value;
     if (language) {
       description.lang = language;
-      description.dir = "ltr";
+    }
+    if (direction) {
+      description.dir = direction;
     }
 
     row.append(term, description);
@@ -235,37 +322,42 @@
 
     const title = document.createElement("h4");
     title.className = "source-title";
-    title.lang = "en";
-    title.dir = "ltr";
-    title.textContent = source.title;
+    title.lang = "ar";
+    title.dir = "rtl";
+    title.textContent = source.arabicTitle;
+
+    const originalTitle = document.createElement("p");
+    originalTitle.className = "source-original-title";
+    originalTitle.lang = "en";
+    originalTitle.dir = "ltr";
+    originalTitle.textContent = source.originalTitle;
+
+    const description = document.createElement("p");
+    description.className = "source-description";
+    description.textContent = source.description;
 
     const metadata = document.createElement("dl");
     metadata.className = "source-metadata";
-    appendMetadata(metadata, "الجهة", source.publisher, "en");
-    appendMetadata(metadata, "لغة المصدر", source.language, "en");
+    appendMetadata(metadata, "الناشر", source.publisher, "en", "ltr");
+    appendMetadata(metadata, "اللغة", source.language, "ar", "rtl");
+
+    const completeness = document.createElement("p");
+    completeness.className = "source-completeness";
+    completeness.textContent = source.completeness;
 
     const status = document.createElement("p");
     status.className = "source-translation-status";
-    status.textContent = source.kind === "text"
-      ? "الترجمة العربية الآلية غير رسمية."
-      : source.subtitleNote;
+    status.textContent = source.translationStatus;
 
     const actions = document.createElement("div");
     actions.className = "source-card-actions";
-    if (source.kind === "text") {
-      addExternalLink(actions, source.url, "اقرأ الأصل", `اقرأ المصدر الرسمي: ${source.title} (يفتح في تبويب جديد)`);
-      const translationUrl = `https://translate.google.com/translate?sl=en&tl=ar&u=${encodeURIComponent(source.url)}`;
-      addExternalLink(
-        actions,
-        translationUrl,
-        "ترجمة آلية",
-        `افتح ترجمة آلية غير رسمية إلى العربية للمصدر: ${source.title} (يفتح في تبويب جديد)`,
-      );
-    } else {
-      addExternalLink(actions, source.url, "شاهد على YouTube", `شاهد العمل الرسمي: ${source.title} (يفتح في تبويب جديد)`);
-    }
-
-    card.append(type, title, metadata, status, actions);
+    addExternalLink(
+      actions,
+      source.url,
+      source.actionLabel,
+      `${source.actionLabel}: ${source.originalTitle} (يفتح في تبويب جديد)`,
+    );
+    card.append(type, title, originalTitle, description, metadata, completeness, status, actions);
     grid.appendChild(card);
   });
 
