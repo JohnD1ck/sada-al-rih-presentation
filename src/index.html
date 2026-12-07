@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="صدى الريح — حكاية أخوين… وطريقين تقاطعا بين الحياة والموت." />
+    <title>صدى الريح | Sada Al-Rih</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
+
+    <nav class="topbar" aria-label="التنقل الرئيسي">
+      <a class="brand" href="#home" aria-label="صدى الريح — الرئيسية">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>صدى الريح</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+        <span class="sr-only">القائمة</span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="#home" aria-current="location">الرئيسية</a>
+        <a href="#stories">الحكايات</a>
+        <span class="nav-unavailable" aria-disabled="true">
+          الشخصيات<span class="sr-only"> — غير متاح بعد</span>
+        </span>
+        <a href="#journey">الذكريات</a>
+        <a href="#sources">المصادر</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-landscape" aria-hidden="true"></div>
+
+        <div class="hero-copy">
+          <h1 id="hero-title">صدى الريح</h1>
+          <p class="hero-subtitle">حكاية أخوين… وطريقين تقاطعا بين الحياة والموت.</p>
+          <p class="hero-line">حين تصمت الريح، تتكلم الذكريات.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="storyLaunch" type="button">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                <path d="M4.5 5.5c2.8-.9 5.3-.5 7.5 1.1v12c-2.2-1.6-4.7-2-7.5-1.1v-12Z" />
+                <path d="M19.5 5.5c-2.8-.9-5.3-.5-7.5 1.1v12c2.2-1.6 4.7-2 7.5-1.1v-12Z" />
+              </svg>
+              <span>ابدأ الحكاية</span>
+              <span class="button-arrow" aria-hidden="true">↓</span>
+            </button>
+            <a class="secondary-button" href="#journey">اكتشف العالم</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="journey" id="journey" aria-labelledby="journey-title">
+        <header class="section-heading reveal">
+          <p class="section-index">01 — المسار</p>
+          <h2 id="journey-title">خطى رجلٍ لا يملك سيفًا،<br />لكن الريح تسند ظهره.</h2>
+        </header>
+
+        <div class="journey-grid">
+          <aside class="chapter-nav reveal" aria-label="مراحل القصة">
+            <button class="chapter-button active" type="button" data-stage="0">
+              <span>١</span>
+              <div><strong>التلميذ المتّقد</strong><small>في ظل المعلم سوما</small></div>
+            </button>
+            <button class="chapter-button" type="button" data-stage="1">
+              <span>٢</span>
+              <div><strong>الغيبة الفادحة</strong><small>وبداية الاتهام</small></div>
+            </button>
+            <button class="chapter-button" type="button" data-stage="2">
+              <span>٣</span>
+              <div><strong>مواجهة الأخ</strong><small>ندمٌ لا يُشفى</small></div>
+            </button>
+            <button class="chapter-button" type="button" data-stage="3">
+              <span>٤</span>
+              <div><strong>التائه والمتأمل</strong><small>التنقّل والتعلّم</small></div>
+            </button>
+            <button class="chapter-button" type="button" data-stage="4">
+              <span>٥</span>
+              <div><strong>الطريق إلى الحقيقة</strong><small>وأثر الريح المتبقي</small></div>
+            </button>
+          </aside>
+
+          <article class="stage-card reveal" aria-live="polite">
+            <div class="stage-art" id="stageArt" aria-hidden="true">
+              <div class="art-orb"></div>
+              <div class="art-leaf leaf-a"></div>
+              <div class="art-leaf leaf-b"></div>
+              <div class="art-kanji" id="stageKanji">風</div>
+            </div>
+            <div class="stage-copy">
+              <p class="stage-status" id="stageStatus">الماضي المؤكد</p>
+              <h3 id="stageTitle">التلميذ المتّقد</h3>
+              <p id="stageText">
+                نشأ ياسيو ويونه في آيونيا، وكان ياسيو موهوبًا وجريئًا، بينما اتسم يونه بالحزم والانضباط.
+                تحت إشراف الشيخ سوما تعلّما فنون السيف والرياح، لكن اندفاع ياسيو أحيانًا سبقه في الطريق.
+              </p>
+              <button class="text-button" id="stageSource" type="button">
+                اقرأ ملخص المصدر الرسمي
+                <span aria-hidden="true">↙</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="stories" id="stories" aria-labelledby="stories-title">
+        <header class="section-heading light reveal">
+          <p class="section-index">02 — المكتبة</p>
+          <h2 id="stories-title">آثار الريح في السرد الرسمي</h2>
+        </header>
+
+        <div class="story-grid" id="storyGrid"></div>
+        <p class="source-note reveal">
+          الملخصات التالية من عملنا الخاص؛ ولا تحتوي على نصوص مترجمة أو مقتطفات محمية.
+        </p>
+      </section>
+
+      <section class="sources" id="sources" aria-labelledby="sources-title">
+        <div class="sources-copy reveal">
+          <p class="section-index">03 — المصادر والحقوق</p>
+          <h2 id="sources-title">نروي بحذر.<br />ونشير دائمًا إلى الأصل.</h2>
+        </div>
+        <div class="sources-panel reveal">
+          <p>
+            صدى الريح مشروع جامعي تعليمي من صنع المعجبين، وغير رسمي. لا يتبع
+            <span lang="en" dir="ltr">Riot Games, Inc.</span>
+            ولا يحظى برعايتها أو تأييدها. شخصيات وعالم
+            <span lang="en" dir="ltr">League of Legends</span>
+            ملك للشركة. هذا الإقرار للتعريف فقط ولا يمنح إذناً أو ترخيصاً باستخدام أي ملكية فكرية.
+          </p>
+          <div class="source-actions">
+            <a href="https://universe.leagueoflegends.com/en_US/story/champion/yasuo/" target="_blank" rel="noreferrer">
+              السيرة الرسمية <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.riotgames.com/en/legal" target="_blank" rel="noreferrer">
+              سياسة الحقوق الرسمية <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>صدى الريح — تجربة سردية مستقلة مبنية بألوان آيونيا وذاكرة الريح.</p>
+      <a href="#home">إلى الأعلى ↑</a>
+    </footer>
+
+    <dialog class="story-experience" id="storyExperience" aria-label="تجربة صدى الريح">
+      <section class="story-entry-screen" id="storyEntryScreen" aria-labelledby="storyEntryTitle">
+        <div class="experience-topline">
+          <span class="experience-brand">صدى الريح</span>
+          <button class="experience-home" id="entryHomeButton" type="button">العودة إلى الرئيسية</button>
+        </div>
+
+        <div class="story-entry-layout">
+          <div class="story-entry-copy">
+            <p class="story-screen-kicker">المشهد المشترك · مهرجان الأرواح — ويهله</p>
+            <h2 id="storyEntryTitle" tabindex="-1">أي الطريقين ستتبع؟</h2>
+            <div class="story-prose opening-prose" id="openingPassage" aria-label="المشهد الافتتاحي"></div>
+          </div>
+          <figure class="branch-art" aria-labelledby="entryArtCredit">
+            <figcaption id="entryArtCredit">منظر طبيعي فوتوغرافي مرجعي من Unsplash، وليس عملاً رسمياً.</figcaption>
+          </figure>
+        </div>
+
+        <p class="story-load-status" id="storyLoadStatus" role="status" aria-live="polite" hidden></p>
+        <div class="branch-choice-grid" aria-label="اختيار مسار الحكاية">
+          <button class="branch-choice branch-choice--yasuo" type="button" data-branch="yasuo" disabled>
+            <span class="branch-choice-index" aria-hidden="true">١</span>
+            <span class="branch-choice-title">ذاكرة الريح</span>
+            <span class="branch-choice-subtitle">حكاية ياسو</span>
+            <span class="branch-choice-action">اتبع هذا الطريق <span aria-hidden="true">←</span></span>
+          </button>
+          <button class="branch-choice branch-choice--yone" type="button" data-branch="yone" disabled>
+            <span class="branch-choice-index" aria-hidden="true">٢</span>
+            <span class="branch-choice-title">قناع الصمت</span>
+            <span class="branch-choice-subtitle">حكاية يوني</span>
+            <span class="branch-choice-action">اتبع هذا الطريق <span aria-hidden="true">←</span></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="story-reader-screen" id="storyReaderScreen" aria-labelledby="sceneTitle" hidden>
+        <div class="reader-topline">
+          <button class="reader-text-button" id="readerBackToEntry" type="button">اختيار الطريق</button>
+          <p class="reader-brand">صدى الريح <span aria-hidden="true">·</span> <span id="readerRouteName"></span></p>
+          <button class="reader-text-button" id="readerHomeButton" type="button">الرئيسية</button>
+        </div>
+
+        <div class="reader-progress">
+          <div
+            class="scene-progress"
+            id="sceneProgress"
+            role="progressbar"
+            aria-label="تقدم القراءة"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+          >
+            <span id="sceneProgressFill"></span>
+          </div>
+          <p id="sceneProgressText"></p>
+        </div>
+
+        <div class="reader-layout">
+          <article class="reader-copy" aria-live="polite">
+            <p class="reader-chapter" id="sceneChapter"></p>
+            <h2 id="sceneTitle" tabindex="-1"></h2>
+            <p class="scene-notice" id="sceneNotice" role="note" hidden></p>
+            <div class="story-prose" id="sceneText"></div>
+          </article>
+          <figure class="scene-art" id="sceneArt" aria-labelledby="sceneArtCredit">
+            <div class="scene-art-layer" aria-hidden="true"></div>
+            <figcaption id="sceneArtCredit">منظر طبيعي فوتوغرافي مرجعي من Unsplash، وليس عملاً رسمياً.</figcaption>
+          </figure>
+        </div>
+
+        <nav class="reader-controls" aria-label="التنقل بين المشاهد">
+          <button class="reader-control reader-control--secondary" id="previousScene" type="button">
+            <span aria-hidden="true">→</span> المشهد السابق
+          </button>
+          <button class="reader-control reader-control--primary" id="nextScene" type="button">
+            المشهد التالي <span aria-hidden="true">←</span>
+          </button>
+          <div class="ending-actions" id="endingActions" hidden>
+            <button class="reader-control reader-control--secondary" id="restartStory" type="button">
+              العودة إلى اختيار الطريق
+            </button>
+          </div>
+        </nav>
+        <div class="reader-utilities">
+          <button class="reader-text-button" id="exploreOtherPath" type="button">اكتشف الطريق الآخر</button>
+        </div>
+      </section>
+    </dialog>
+
+    <dialog class="story-dialog" id="storyDialog">
+      <div class="dialog-inner">
+        <button class="dialog-close" type="button" aria-label="إغلاق">×</button>
+        <p class="dialog-kicker" id="dialogKicker"></p>
+        <h2 id="dialogTitle"></h2>
+        <p id="dialogText"></p>
+        <a id="dialogLink" href="#" target="_blank" rel="noreferrer">افتح المصدر الرسمي ↗</a>
+      </div>
+    </dialog>
+
+    <script src="./scripts/main.js"></script>
+  </body>
+</html>
