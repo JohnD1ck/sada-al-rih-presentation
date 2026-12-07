@@ -17,11 +17,12 @@ $files = @(
   @{ Source = "src/styles/main.css"; Destination = "styles/main.css" },
   @{ Source = "src/scripts/main.js"; Destination = "scripts/main.js" },
   @{ Source = "src/data/manuscript.md"; Destination = "data/manuscript.md" },
-  @{ Source = "assets/backgrounds/ionian-forest.jpg"; Destination = "assets/backgrounds/ionian-forest.jpg" },
-  @{ Source = "assets/backgrounds/ionian-mountains.jpg"; Destination = "assets/backgrounds/ionian-mountains.jpg" }
+  @{ Source = "assets/riot/ionia-region.jpg"; Destination = "assets/riot/ionia-region.jpg" },
+  @{ Source = "assets/riot/Yasuo_0.jpg"; Destination = "assets/riot/Yasuo_0.jpg" },
+  @{ Source = "assets/riot/Yone_0.jpg"; Destination = "assets/riot/Yone_0.jpg" }
 )
 $expectedFiles = @($files | ForEach-Object { $_.Destination } | Sort-Object)
-$expectedDirectories = @("assets", "assets/backgrounds", "data", "scripts", "styles") | Sort-Object
+$expectedDirectories = @("assets", "assets/riot", "data", "scripts", "styles") | Sort-Object
 $stagingCreated = $false
 $manifestTemporaryCreated = $false
 
@@ -57,7 +58,7 @@ function Assert-ArtifactInventory([string]$Directory) {
   $fileDifferences = @(Compare-Object -ReferenceObject $expectedFiles -DifferenceObject $inventory.Files)
   $directoryDifferences = @(Compare-Object -ReferenceObject $expectedDirectories -DifferenceObject $inventory.Directories)
   if ($fileDifferences.Count -gt 0 -or $directoryDifferences.Count -gt 0) {
-    throw "The artifact tree does not exactly match the six-file website allowlist: $Directory"
+    throw "The artifact tree does not exactly match the configured website file allowlist: $Directory"
   }
 }
 
@@ -148,7 +149,7 @@ try {
 
     if ($file.Source -eq "src/styles/main.css") {
       $cssContent = [System.IO.File]::ReadAllText($sourcePath)
-      $cssContent = $cssContent.Replace("../../assets/backgrounds/", "../assets/backgrounds/")
+      $cssContent = $cssContent.Replace("../../assets/riot/", "../assets/riot/")
       [System.IO.File]::WriteAllText($destinationPath, $cssContent, $utf8WithoutBom)
     }
   }

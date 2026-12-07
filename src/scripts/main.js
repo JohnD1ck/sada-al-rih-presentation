@@ -10,6 +10,7 @@
       kanji: "風",
       text: "تبدأ الحكاية ببذرة القيقب التي قدمها يوني لياسو، وبسنوات التدريب لدى الشيخ سوما.",
       sceneId: "yasuo-maple-seed",
+      art: "yasuo",
     },
     {
       status: "الفصل الثاني",
@@ -17,6 +18,7 @@
       kanji: "罪",
       text: "يغادر ياسو موقعه الذي كُلّف بحراسته، معتقداً أن بوسعه أن يصنع فرقاً في المعركة.",
       sceneId: "yasuo-protection",
+      art: "yasuo",
     },
     {
       status: "الفصل الثالث",
@@ -24,6 +26,7 @@
       kanji: "師",
       text: "يعود ياسو ليجد الشيخ سوما قد مات، وتثير آثار أسلوب الرياح الشك حوله.",
       sceneId: "yasuo-dead-teacher",
+      art: "yasuo",
     },
     {
       status: "الفصل الرابع",
@@ -31,6 +34,7 @@
       kanji: "兄",
       text: "تتحول المطاردة إلى مواجهة بين ياسو وأخيه يوني، وتنتهي بسقوط يوني.",
       sceneId: "yasuo-brothers",
+      art: "shared",
     },
     {
       status: "الفصل الخامس",
@@ -38,6 +42,7 @@
       kanji: "旅",
       text: "يتجول ياسو في الجبال، ويلتقي تاليا، ويتعلم معها شيئاً من الصبر.",
       sceneId: "yasuo-endless-road",
+      art: "yasuo",
     },
     {
       status: "الفصل السادس",
@@ -45,6 +50,7 @@
       kanji: "道",
       text: "تكشف عودة ياسو إلى قريته أن ريفن تسببت في موت سوما دون قصد.",
       sceneId: "yasuo-late-truth",
+      art: "yasuo",
     },
     {
       status: "الفصل السابع",
@@ -52,6 +58,7 @@
       kanji: "魂",
       text: "في ويهله، يلتقي ياسو ويوني من جديد بينما يواجهان الأزاكانا.",
       sceneId: "yasuo-spirit-festival",
+      art: "shared",
     },
   ];
 
@@ -77,6 +84,7 @@
     stageTitle.textContent = stage.title;
     stageText.textContent = stage.text;
     stageKanji.textContent = stage.kanji;
+    stageArt.dataset.art = stage.art;
     stageSource.dataset.sceneId = stage.sceneId;
   }
 
@@ -128,42 +136,85 @@
   const entryHomeButton = document.querySelector("#entryHomeButton");
   const exploreOtherPath = document.querySelector("#exploreOtherPath");
   const restartStory = document.querySelector("#restartStory");
+  const hero = document.querySelector(".hero");
+  const heroLandscape = document.querySelector(".hero-landscape");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let fadeFrame = 0;
+
+  function updateScrollFades() {
+    fadeFrame = 0;
+    if (reduceMotion.matches) {
+      heroLandscape.style.opacity = "1";
+      stageArt.style.opacity = "1";
+      storyExperience.querySelectorAll(".branch-art, .scene-art").forEach((art) => {
+        art.style.opacity = "1";
+      });
+      return;
+    }
+
+    const heroBounds = hero.getBoundingClientRect();
+    const heroFade = Math.max(0, Math.min(1, heroBounds.bottom / (hero.offsetHeight * 0.72)));
+    heroLandscape.style.opacity = String(heroFade);
+
+    const stageBounds = stageArt.getBoundingClientRect();
+    const stageFadeDistance = Math.max(100, stageBounds.height * 0.55);
+    stageArt.style.opacity = String(Math.max(0, Math.min(1, stageBounds.bottom / stageFadeDistance)));
+
+    const storyArt = storyReaderScreen.hidden
+      ? storyEntryScreen.querySelector(".branch-art")
+      : sceneArt;
+    if (!storyExperience.open || !storyArt) {
+      return;
+    }
+
+    const dialogBounds = storyExperience.getBoundingClientRect();
+    const artBounds = storyArt.getBoundingClientRect();
+    const fadeDistance = Math.max(100, Math.min(220, artBounds.height * 0.34));
+    const artFade = Math.max(0, Math.min(1, (artBounds.bottom - dialogBounds.top - 80) / fadeDistance));
+    storyArt.style.opacity = String(artFade);
+  }
+
+  function scheduleScrollFades() {
+    if (!fadeFrame) {
+      fadeFrame = window.requestAnimationFrame(updateScrollFades);
+    }
+  }
 
   const openingScene = {
     id: "shared-opening",
     title: "مهرجان الأرواح",
     sourceHeading: "المشهد الافتتاحي: حين تتكلم الأرواح",
-    art: "spirits",
+    art: "shared",
     segment: "opening",
   };
   const yasuoScenes = [
-    { id: "yasuo-maple-seed", title: "بذرة القيقب", sourceHeading: "الفصل الأول: بذرة القيقب", art: "forest" },
-    { id: "yasuo-protection", title: "عهد الحماية", sourceHeading: "الفصل الثاني: عهد الحماية", art: "mountains" },
-    { id: "yasuo-dead-teacher", title: "المعلم الميت", sourceHeading: "الفصل الثالث: المعلم الميت", art: "mountains" },
-    { id: "yasuo-brothers", title: "دم الأخوين", sourceHeading: "الفصل الرابع: دم الأخوين", art: "spirits" },
-    { id: "yasuo-endless-road", title: "الطريق الذي لا ينتهي", sourceHeading: "الفصل الخامس: الطريق الذي لا ينتهي", art: "mountains" },
-    { id: "yasuo-late-truth", title: "الحقيقة المتأخرة", sourceHeading: "الفصل السادس: الحقيقة المتأخرة", art: "forest" },
-    { id: "yasuo-spirit-festival", title: "مهرجان الأرواح", sourceHeading: "الفصل السابع: مهرجان الأرواح", art: "spirits" },
+    { id: "yasuo-maple-seed", title: "بذرة القيقب", sourceHeading: "الفصل الأول: بذرة القيقب", art: "yasuo" },
+    { id: "yasuo-protection", title: "عهد الحماية", sourceHeading: "الفصل الثاني: عهد الحماية", art: "yasuo" },
+    { id: "yasuo-dead-teacher", title: "المعلم الميت", sourceHeading: "الفصل الثالث: المعلم الميت", art: "yasuo" },
+    { id: "yasuo-brothers", title: "دم الأخوين", sourceHeading: "الفصل الرابع: دم الأخوين", art: "shared" },
+    { id: "yasuo-endless-road", title: "الطريق الذي لا ينتهي", sourceHeading: "الفصل الخامس: الطريق الذي لا ينتهي", art: "yasuo" },
+    { id: "yasuo-late-truth", title: "الحقيقة المتأخرة", sourceHeading: "الفصل السادس: الحقيقة المتأخرة", art: "yasuo" },
+    { id: "yasuo-spirit-festival", title: "مهرجان الأرواح", sourceHeading: "الفصل السابع: مهرجان الأرواح", art: "shared" },
   ];
   const yoneScenes = [
-    { id: "yone-protected-brother", title: "الأخ الذي كنت أحميه", sourceHeading: "الفصل الأول: الأخ الذي كنت أحميه", art: "forest" },
-    { id: "yone-absent-master", title: "المعلم الذي لم يعد", sourceHeading: "الفصل الثاني: المعلم الذي لم يعد", art: "mountains" },
-    { id: "yone-final-confrontation", title: "المواجهة الأخيرة", sourceHeading: "الفصل الثالث: المواجهة الأخيرة", art: "spirits" },
-    { id: "yone-beyond-death", title: "ما وراء الموت", sourceHeading: "الفصل الرابع: ما وراء الموت", art: "spirits" },
-    { id: "yone-mask", title: "القناع", sourceHeading: "الفصل الخامس: القناع", art: "mountains" },
-    { id: "yone-truth", title: "مطاردة الحقيقة", sourceHeading: "الفصل السادس: مطاردة الحقيقة", art: "forest" },
-    { id: "yone-spirit-festival", title: "مهرجان الأرواح", sourceHeading: "الفصل السابع: مهرجان الأرواح", art: "spirits" },
+    { id: "yone-protected-brother", title: "الأخ الذي كنت أحميه", sourceHeading: "الفصل الأول: الأخ الذي كنت أحميه", art: "yone" },
+    { id: "yone-absent-master", title: "المعلم الذي لم يعد", sourceHeading: "الفصل الثاني: المعلم الذي لم يعد", art: "yone" },
+    { id: "yone-final-confrontation", title: "المواجهة الأخيرة", sourceHeading: "الفصل الثالث: المواجهة الأخيرة", art: "shared" },
+    { id: "yone-beyond-death", title: "ما وراء الموت", sourceHeading: "الفصل الرابع: ما وراء الموت", art: "yone" },
+    { id: "yone-mask", title: "القناع", sourceHeading: "الفصل الخامس: القناع", art: "yone" },
+    { id: "yone-truth", title: "مطاردة الحقيقة", sourceHeading: "الفصل السادس: مطاردة الحقيقة", art: "yone" },
+    { id: "yone-spirit-festival", title: "مهرجان الأرواح", sourceHeading: "الفصل السابع: مهرجان الأرواح", art: "shared" },
   ];
   const convergenceScenes = [
-    { id: "shared-face-from-past", title: "وجه من الماضي", sourceHeading: "المشهد الأول: وجه من الماضي", art: "spirits" },
-    { id: "shared-two-swords", title: "سيفان ضد الظلام", sourceHeading: "المشهد الثاني: سيفان ضد الظلام", art: "spirits" },
-    { id: "shared-bitter-blessing", title: "مباركة مُرّة", sourceHeading: "المشهد الثالث: مباركة مُرّة", art: "mountains" },
+    { id: "shared-face-from-past", title: "وجه من الماضي", sourceHeading: "المشهد الأول: وجه من الماضي", art: "shared" },
+    { id: "shared-two-swords", title: "سيفان ضد الظلام", sourceHeading: "المشهد الثاني: سيفان ضد الظلام", art: "shared" },
+    { id: "shared-bitter-blessing", title: "مباركة مُرّة", sourceHeading: "المشهد الثالث: مباركة مُرّة", art: "shared" },
   ];
   const endingScene = {
     id: "shared-ending",
     title: "ما لا تحمله الريح",
     sourceHeading: "الخاتمة: ما لا تحمله الريح",
-    art: "mountains",
+    art: "shared",
     segment: "ending",
   };
   const libraryGroups = [
@@ -307,6 +358,7 @@
     storyReaderScreen.hidden = true;
     storyExperience.scrollTop = 0;
     storyEntryTitle.focus({ preventScroll: true });
+    scheduleScrollFades();
   }
 
   function closeStoryExperience() {
@@ -365,7 +417,13 @@
     endingActions.hidden = !isEnding;
     readerBackToEntry.setAttribute("aria-label", `العودة إلى اختيار الطريق من ${scene.title}`);
     exploreOtherPath.textContent = currentBranch === "yasuo" ? "اكتشف طريق قناع الصمت" : "اكتشف طريق ذاكرة الريح";
-    sceneArt.setAttribute("aria-label", `منظر طبيعي مرجعي للمشهد: ${scene.title}`);
+    const artDescription = scene.art === "yasuo"
+      ? "رسم فني رسمي لياسو"
+      : scene.art === "yone"
+        ? "رسم فني رسمي ليوني"
+        : "منظر طبيعي رسمي من إيونيا";
+    sceneArt.setAttribute("aria-label", `${artDescription}، للمشهد: ${scene.title}`);
+    scheduleScrollFades();
   }
 
   function startPath(branch, sceneId) {
@@ -383,6 +441,7 @@
     renderScene();
     storyExperience.scrollTop = 0;
     sceneTitle.focus({ preventScroll: true });
+    scheduleScrollFades();
   }
 
   function openManuscriptScene(branch, sceneId, returnFocusTarget) {
@@ -451,7 +510,11 @@
   readerHomeButton.addEventListener("click", closeStoryExperience);
   storyExperience.addEventListener("close", () => {
     restoreFocusTarget.focus({ preventScroll: true });
+    scheduleScrollFades();
   });
+  storyExperience.addEventListener("scroll", scheduleScrollFades, { passive: true });
+  window.addEventListener("scroll", scheduleScrollFades, { passive: true });
+  reduceMotion.addEventListener("change", scheduleScrollFades);
 
   storyLoadStatus.textContent = "جارٍ تحضير الحكاية...";
   storyLoadStatus.hidden = false;
@@ -471,6 +534,7 @@
   }
   window.addEventListener("scroll", updateProgress, { passive: true });
   updateProgress();
+  scheduleScrollFades();
 
   const reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
